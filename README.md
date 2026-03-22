@@ -64,7 +64,7 @@ netvigil/
 
 ### 1. Clone and install
 ```bash
-git clone https://github.com/yourusername/netvigil.git
+git clone https://github.com/kunika18/netvigil.git
 cd netvigil
 npm install
 ```
@@ -132,4 +132,4 @@ React Dashboard  ──── Chart.js visualizations
 
 ---
 
-*Made by [Your Name] · CSE · [Your College]*
+*Made by Kunika Singh*
