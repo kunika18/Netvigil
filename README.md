@@ -6,7 +6,7 @@
 ![NetVigil Dashboard](https://via.placeholder.com/900x500/0f1624/14b8a6?text=NetVigil+Dashboard)
 
 ## Live Demo
-🔗 **[netvigil.vercel.app](https://netvigil.vercel.app)** ← replace with your real URL
+🔗**Live Demo → coming soon**
 
 ---
 
